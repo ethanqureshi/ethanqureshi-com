@@ -40,7 +40,7 @@ const entries: ExperienceEntry[] = [
     coverLogo: true,
     role: "Derivatives Trader · Self-employed",
     bullets: [
-      "6 figures in lifetime revenue trading futures and perpetual prop firms",
+      "6 figures in lifetime revenue trading futures and perpetuals prop firms",
       "Built a custom analytics dashboard to track trading performance across all prop firm accounts.",
     ],
   },
