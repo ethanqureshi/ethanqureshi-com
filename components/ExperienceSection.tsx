@@ -40,8 +40,8 @@ const entries: ExperienceEntry[] = [
     coverLogo: true,
     role: "Futures Trader · Self-employed",
     bullets: [
-      "5 figures/mo in revenue trading NQ (Nasdaq-100) futures across prop firms",
-      "Built a custom risk dashboard and a backtesting engine that tested 25,000+ strategy variants on 7 years of 1-minute Nasdaq-100 futures data.",
+      "6 figures in lifetime revenue trading futures and perpetual prop firms",
+      "Built a custom analytics dashboard to track trading performance across all prop firm accounts.",
     ],
   },
   // MatPad is a product rather than a role; it lives in the Projects section.
