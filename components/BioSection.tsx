@@ -79,15 +79,15 @@ export default function BioSection() {
               investment banking turned into a passion for building.
             </p>
             <p>
-              Today, I&apos;m Head of Growth at Wrestle AI, leading community and
-              creator growth for a leading sports-tech innovation mobile app.
-              I&apos;m also an independent futures trader, running prop-funded
-              capital in the NQ markets. Before Wrestle AI, I drove growth for
-              Fit AI, an AI-powered fitness app, and built MatPad, a camp
-              management platform for wrestling directors. Next, I want to build
-              at the frontier of AI: founding a company, joining a
-              high-conviction early-stage team, or shipping products with real
-              impact.
+              Today I&apos;m Head of Growth at Wrestle AI, a grappling
+              sports-tech app, where I run community and creator partnerships. I
+              also run my own trading business in futures and perpetuals, and I
+              write the backtesting and execution software behind it. Before
+              Wrestle AI, I led growth at Fit AI, an AI fitness app, and built
+              MatPad, a wrestling camp management platform. Next, I plan to grow
+              my trading business further into crypto, prediction markets and
+              AI-driven tools. I&apos;m also open to joining an early team
+              building in that space.
             </p>
           </div>
         </Reveal>
